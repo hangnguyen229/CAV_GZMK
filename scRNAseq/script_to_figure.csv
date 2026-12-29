@@ -1,0 +1,19 @@
+panel,script,analysis,unit_or_denominator,pdf_path,source_table_or_R_object
+1B,03_scRNAseq_CD45_processing.R,CCA UMAP by major immune population,One point per immune cell,Manuscript_panels/1B.pdf,1BE_S1AC_cells.csv
+1C,03_scRNAseq_CD45_processing.R,Population proportions and unweighted mean across explants,All immune cells within each explant,Manuscript_panels/1C.pdf,1C.csv and 1C_average.csv
+1D,03_scRNAseq_CD45_processing.R,"Positive markers ranked by average log2 fold change among scaled genes, top 10 per lineage including ties",Gene-wise z-score across three lineage means,Manuscript_panels/1D.pdf,1D_markers.csv and 1D_zscores.csv
+1E,03_scRNAseq_CD45_processing.R,Normalized GZMK and GZMB expression on CCA UMAP,One point per immune cell,Manuscript_panels/1E.pdf,1BE_S1AC_cells.csv
+1G,04_scRNAseq_CD4_CD8_NK_processing.R,CD4 T cell UMAP by subtype,One point per lineage cell,Manuscript_panels/1G_cd4.pdf,1GH_cd4.csv
+1G,04_scRNAseq_CD4_CD8_NK_processing.R,CD8 T cell UMAP by subtype,One point per lineage cell,Manuscript_panels/1G_cd8.pdf,1GH_cd8.csv
+1G,04_scRNAseq_CD4_CD8_NK_processing.R,NK cell UMAP by subtype,One point per lineage cell,Manuscript_panels/1G_NK.pdf,1GH_NK.csv
+1H,04_scRNAseq_CD4_CD8_NK_processing.R,CD4 T cell UMAP by GZMK and GZMB expression,One point per lineage cell,Manuscript_panels/1H_cd4.pdf,1GH_cd4.csv
+1H,04_scRNAseq_CD4_CD8_NK_processing.R,CD8 T cell UMAP by GZMK and GZMB expression,One point per lineage cell,Manuscript_panels/1H_cd8.pdf,1GH_cd8.csv
+1H,04_scRNAseq_CD4_CD8_NK_processing.R,NK cell UMAP by GZMK and GZMB expression,One point per lineage cell,Manuscript_panels/1H_NK.pdf,1GH_NK.csv
+S1A,03_scRNAseq_CD45_processing.R,CCA UMAP with cluster IDs,One point per immune cell,Manuscript_panels/S1A.pdf,1BE_S1AC_cells.csv
+S1B,03_scRNAseq_CD45_processing.R,Canonical markers by major immune population,Percent expressing and scaled average expression,Manuscript_panels/S1B.pdf,S1B.csv
+S1C,03_scRNAseq_CD45_processing.R,CCA UMAP split by explant,One point per immune cell,Manuscript_panels/S1C.pdf,1BE_S1AC_cells.csv
+S1D,04_scRNAseq_CD4_CD8_NK_processing.R,CD4 T subtype markers and proportions,Marker expression per subtype and fraction of lineage cells per explant,Manuscript_panels/S1D.pdf,S1D_markers.csv and S1D_proportions.csv
+S1E,04_scRNAseq_CD4_CD8_NK_processing.R,CD8 T subtype markers and proportions,Marker expression per subtype and fraction of lineage cells per explant,Manuscript_panels/S1E.pdf,S1E_markers.csv and S1E_proportions.csv
+S1F,04_scRNAseq_CD4_CD8_NK_processing.R,NK subtype markers and proportions,Marker expression per subtype and fraction of lineage cells per explant,Manuscript_panels/S1F.pdf,S1F_markers.csv and S1F_proportions.csv
+3A,05_TCR_manuscript_figures.R,Unique graft TCR beta CDR3 nucleotide sequences detected in paired blood,Distinct sequences per recipient and GZMK group,TCR_manuscript_figures/Figure_3A.pdf,R object gzmk_overlap_summary
+S3,05_TCR_manuscript_figures.R,Paired blood detection of graft clonotypes with at least two GZMK-positive cells,Evaluable CTaa clonotypes per recipient,TCR_manuscript_figures/Figure_S3B.pdf,R object blood_plot_labels

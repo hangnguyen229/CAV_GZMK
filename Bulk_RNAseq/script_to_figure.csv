@@ -1,0 +1,17 @@
+panel,script,section_lines,analysis,pdf,related_tables,status
+5A,Bulk_RNAseq_manuscript.R,99-170,PCA and centroids,figures/Fig5A_PCA_centroid_trajectories.pdf,results/Fig5A_coordinates.csv | results/Fig5A_PCA_centroids.csv,Generated
+5B,Bulk_RNAseq_manuscript.R,172-204,Wald contrasts and volcano plots,figures/Fig5B_volcano.pdf,results/Wald_tests.csv | results/Fig5B_labels.csv,Reconstructed using Methods thresholds
+5C,Bulk_RNAseq_manuscript.R,241-351,Three-cluster heatmap,figures/Fig5C_heatmap.pdf,results/Fig5_clusters.csv | results/temporal_zscores.csv,Generated
+5C,Bulk_RNAseq_manuscript.R,241-351,Temporal trajectories,figures/Fig5C_trajectories.pdf,results/Fig5_trajectories.csv,Generated
+5D,Bulk_RNAseq_manuscript.R,353-378,Hallmark overrepresentation,figures/Fig5D.pdf,results/Fig5_Hallmark.csv,Generated
+6A,Bulk_RNAseq_manuscript.R,206-238,IL6 normalized counts,figures/Fig6A_IL6.pdf,results/Fig6A_IL6_data.csv,Generated
+6D,Bulk_RNAseq_manuscript.R,206-238,ACAN normalized counts,figures/Fig6D_ACAN.pdf,results/Fig6D_ACAN_data.csv,Generated
+S6A,Bulk_RNAseq_manuscript.R,457-480,PC1 module profiles,figures/FigS6A.pdf,results/FigS6A_genes.csv,Reconstructed from saved modules or PCA
+S6B,Bulk_RNAseq_manuscript.R,492-503,GO biological processes,figures/FigS6B_original.pdf,,Copied when available. Optional rebuild_go creates FigS6B.pdf and FigS6B_GO.csv
+S6C,Bulk_RNAseq_manuscript.R,457-480,PC2 module profiles,figures/FigS6C.pdf,results/FigS6C_genes.csv,Reconstructed from saved modules or PCA
+S6D,Bulk_RNAseq_manuscript.R,482-490,Top 50 absolute PC2 loadings,figures/FigS6D.pdf,results/FigS6D_zscores.csv,Reconstructed from saved modules or PCA
+S7A,Bulk_RNAseq_manuscript.R,241-337,Two-cluster heatmap,figures/FigS7A.pdf,results/FigS7_clusters.csv | results/temporal_zscores.csv,Generated
+S7B,Bulk_RNAseq_manuscript.R,338-351,Temporal trajectories,figures/FigS7B.pdf,results/FigS7_trajectories.csv,Generated
+S7C,Bulk_RNAseq_manuscript.R,353-378,Hallmark overrepresentation,figures/FigS7C.pdf,results/FigS7_Hallmark.csv,Generated
+S8A,Bulk_RNAseq_manuscript.R,509-566,TF activity and joint F-test,figures/FigS8A_recalculated.pdf,results/FigS8A_activity.csv | results/04_Dynamic_TF_Activities_FDR05.csv,Recalculated scores with original TF selection. Verify network version
+S8B,Bulk_RNAseq_manuscript.R,"504-508, 567-632",Annotated regulatory model,figures/FigS8B.pdf,,Copied when available. Optional GENIE3 rebuild exports edges and regulators only
