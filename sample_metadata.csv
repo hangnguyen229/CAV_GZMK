@@ -1,0 +1,10 @@
+library_id,input_directory,barcode_prefix,case_id,initial_caseID,fig1_S1_explant,fraction,SoupX,library_PCs,archived_CD45_cells,VDJ_used,fig3A_S3_explant,Cell_Ranger_GEX,Cell_Ranger_VDJ
+EZ02,EZ02b,ez02,CAV113,CAV113_CD45,Explant 1,CD45-enriched,No,12,5921,No,,Unverified,Not used
+EZ04,EZ04,ez04,CAV115,CAV115_total,Explant 2,Total,Yes,12,893,No,,Unverified,Not used
+EZ05,EZ05,ez05,CAV115,CAV115_CD45,Explant 2,CD45-enriched,Yes,12,1488,Yes,Explant 1,Unverified,Unverified
+EZ06,EZ06,ez06,CAV118,CAV118_total,Explant 3,Total,Yes,14,2560,No,,5.0.1,Not used
+EZ07,EZ07,ez07,CAV118,CAV118_CD45,Explant 3,CD45-enriched,Yes,15,4010,Yes,Explant 2,5.0.1,6.1.1
+EZ08,EZ08,ez08,CAV119,CAV119_total,Explant 4,Total,Yes,8,468,No,,5.0.1,Not used
+EZ09,EZ09,ez09,CAV119,CAV119_CD45,Explant 4,CD45-enriched,Yes,8,1343,Yes,,5.0.1,6.1.1
+EZ16,EZ16,ez16,CAV124,CAV124_total,Explant 5,Total,Yes,12,2204,No,,6.1.2,Not used
+EZ17,EZ17,ez17,CAV124,CAV124_CD45,Explant 5,CD45-enriched,Yes,15,2786,Yes,Explant 3,6.1.2,Unverified
