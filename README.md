@@ -1,4 +1,4 @@
-# GZMK in human cardiac allograft vasculopathy
+# GZMK expressing cells in human cardiac allograft vasculopathy
 
 R analysis scripts and documentation accompanying a study of granzyme K (GZMK) in human cardiac allograft vasculopathy (CAV).
 
